@@ -44,7 +44,7 @@ Do these steps in order:
 
     you should see:
 
-     `count`
-    `-------`
-     `15620`
+     `count`  
+    `-------`  
+     `15620`  
     `(1 row)`
