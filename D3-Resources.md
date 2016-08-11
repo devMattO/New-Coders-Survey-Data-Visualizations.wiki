@@ -11,3 +11,4 @@
 * [SVG & D3 Transitions and Selections](https://bost.ocks.org/mike/circles/)
 * [Scott Murray D3 Tutorial](http://alignedleft.com/tutorials/d3)
 * [D3.js Gallery -- tons of examples](http://christopheviau.com/d3list/gallery.html)
+* [C3.js examples](http://c3js.org/examples.html)
