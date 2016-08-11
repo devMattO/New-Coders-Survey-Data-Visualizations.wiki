@@ -34,4 +34,17 @@ Do these steps in order:
     `> psql`  
     `> \c programmerdata;`
 
-    Load the CSV file, type the command below, replacing the dummy path with the path to your CSV file
+    [Load the CSV file](https://github.com/devMattO/New-Coders-Survey-Data-Visualizations/wiki/Data-import-(PostgreSQL)), replacing the dummy path with the path to your CSV file.
+
+    If it runs correctly, you should see the number “15620” - the number of new records added.
+
+    You can test this through a quick SELECT statement:
+
+    `> SELECT COUNT(*) FROM surveydata;`
+
+    you should see:
+
+     `count`
+    `-------`
+     `15620`
+    `(1 row)`
