@@ -6,7 +6,7 @@
 
 ### Info
 
-[How to connect GraphQL and PostreSQL](http://stackoverflow.com/questions/35940528/how-to-connect-graphql-and-postresql)
+[How to connect GraphQL and PostgreSQL](http://stackoverflow.com/questions/35940528/how-to-connect-graphql-and-postresql)
 
 [Awesome GraphQL](https://github.com/chentsulin/awesome-graphql)
 
