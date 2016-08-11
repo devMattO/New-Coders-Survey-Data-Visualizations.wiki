@@ -47,8 +47,8 @@
  HasStudentDebt | BOOLEAN |  | 
  HomeMortgageOwe | INTEGER |  | 
  HoursLearning | INTEGER |  | 
- IDx | STRING | Length: 63 | 
- IDy | STRING | Length: 63 | 
+ IDx | STRING | Length: 63 | Original name: "ID.x"
+ IDy | STRING | Length: 63 | Original name: "ID.y"
  Income | INTEGER |  | 
  IsEthnicMinority | BOOLEAN |  | 
  IsReceiveDiabilitiesBenefits | BOOLEAN |  | 
