@@ -34,3 +34,4 @@ Do these steps in order:
     `> psql`  
     `> \c programmerdata;`
 
+    Load the CSV file, type the command below, replacing the dummy path with the path to your CSV file
