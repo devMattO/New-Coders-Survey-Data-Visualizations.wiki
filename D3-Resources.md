@@ -16,10 +16,11 @@
 # C3 Resources
 
 ### How to use:
-* Touch [`d3.min.js`](d3js.org) and [`c3.min.js`](https://raw.githubusercontent.com/c3js/c3/master/c3.min.js) in your `lib` directory located in `public` directory
+* Touch [`d3.min.js`](d3js.org) and [`c3.min.js`](https://raw.githubusercontent.com/c3js/c3/master/c3.min.js) in  
+ your `lib` directory located in `public` directory
 * `<script src="[path to file]/d3.min.js"></script>`  
   `<script src="[path to file]/c3.min.js"> </script>`
-* 
+
 
 * [Reusable Charts C3js](http://c3js.org/)
 * [C3js Github Resources](https://github.com/c3js/c3)
