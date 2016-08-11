@@ -7,5 +7,5 @@
 
 ### Change notes: 
 
-* Updated db migration setup to account for unusually long answer in some text fields. 
-* Updated CSV to remove decimal points in some number fields.
+* Updated [db migration setup](https://github.com/devMattO/New-Coders-Survey-Data-Visualizations/blob/master/migrations/20160810014610-surveydata_table.js) to account for unusually long answer in [some text fields](https://github.com/devMattO/New-Coders-Survey-Data-Visualizations/wiki/Field-definitions). 
+* Updated [CSV](https://github.com/devMattO/New-Coders-Survey-Data-Visualizations/blob/master/2016-FCC-New-Coders-Survey-Data.csv.zip) to remove decimal points in some number fields.
