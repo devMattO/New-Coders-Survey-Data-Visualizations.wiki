@@ -16,8 +16,8 @@
 # C3 Resources
 
 ### How to use:
-1. `<script src="lib/d3.min.js"></script>`
-`<script src="lib/c3.min.js"> </script>`
+* `<script src="lib/d3.min.js"></script>`
+* `<script src="lib/c3.min.js"> </script>`
 
 * [Reusable Charts C3js](http://c3js.org/)
 * [C3js Github Resources](https://github.com/c3js/c3)
