@@ -48,8 +48,8 @@
  HasStudentDebt | 6371 | 40.79
  HomeMortgageOwe | 1501 | 9.61
  HoursLearning | 14942 | 95.66
- ID.x | 15620 | 100.00
- ID.y | 13928 | 89.17
+ _ID.x_ | _15620_ | _100.00_
+ _ID.y_ | _13928_ | _89.17_
  Income | 7329 | 46.92
  IsEthnicMinority | 13645 | 87.36
  IsReceiveDiabilitiesBenefits | 13530 | 86.62
@@ -65,11 +65,11 @@
  MaritalStatus | 4010 | 25.67
  MoneyForLearning | 14679 | 93.98
  MonthsProgramming | 15014 | 96.12
- NetworkID | 15620 | 100.00
- Part1EndTime | 15620 | 100.00
- Part1StartTime | 15620 | 100.00
- Part2EndTime | 13928 | 89.17
- Part2StartTime | 13928 | 89.17
+ _NetworkID_ | _15620_ | _100.00_
+ _Part1EndTime_ | _15620_ | _100.00_
+ _Part1StartTime_ | _15620_ | _100.00_
+ _Part2EndTime_ | _13928_ | _89.17_
+ _Part2StartTime_ | _13928_ | _89.17_
  PodcastChangeLog | 583 | 3.73
  PodcastCodeNewbie | 1878 | 12.02
  PodcastCodingBlocks | 16 | 0.10
