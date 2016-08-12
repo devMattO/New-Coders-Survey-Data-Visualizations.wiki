@@ -6,7 +6,7 @@
           company_name: company # alias for frontend if you need a certain name
           avatar_url @include(if: $showAvatar)
           repos{
-            ...RepoInfo
+            ...RepoInfo #fragment
           }
         }
       }
@@ -14,7 +14,7 @@
     query facebookQuery{
       github{
         repo(ownerUsername: "facebook", name: "graphql"){
-          ...RepoInfo
+          ...RepoInfo #fragment
         }
       }
     }
