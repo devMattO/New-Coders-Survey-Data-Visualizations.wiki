@@ -1,5 +1,5 @@
 ## Queries
-    `query GithubUserRepos ($userName: String!, $showAvatar: Boolean!) {
+    query GithubUserRepos ($userName: String!, $showAvatar: Boolean!) {
       github {
         user(username: $userName){
           id
@@ -30,12 +30,12 @@
       commits{
         message
       }
-    }`
+    }
   
 ### Querying Variables
-    `{
+    {
       "userName": "devmatto",
 	    "showAvatar": true
-    }`
+    }
 
 
