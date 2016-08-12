@@ -35,7 +35,7 @@
 ### Querying Variables
     {
       "userName": "devmatto",
-	    "showAvatar": true
+      "showAvatar": true
     }
 
 
