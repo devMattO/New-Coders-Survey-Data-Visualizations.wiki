@@ -18,6 +18,7 @@
 ### How to use:
 * Touch [`d3.min.js`](d3js.org) and [`c3.min.js`](https://raw.githubusercontent.com/c3js/c3/master/c3.min.js) in  
  your `lib` directory located in `public` directory
+* Touch `c3.css` in `css` directory
 * `<script src="[path to file]/d3.min.js"></script>`  
   `<script src="[path to file]/c3.min.js"> </script>`
 
