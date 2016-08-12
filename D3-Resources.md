@@ -17,11 +17,23 @@
 
 ### How to use:
 * Touch [`d3.min.js`](d3js.org) and [`c3.min.js`](https://raw.githubusercontent.com/c3js/c3/master/c3.min.js) in  
- your `public/lib` directory   
+ your `public/lib` directory  
+* Insert these scripts into `index.html`:  
+ `<div id="chart"></div>`
  `<script src="[path to file]/d3.min.js"></script>`  
  `<script src="[path to file]/c3.min.js"> </script>`
 * Touch [`c3.min.css`](https://raw.githubusercontent.com/c3js/c3/master/c3.min.css) in `public/css` directory  
    `<link href="/css/c3.css" rel="stylesheet" type="text/css">`
+* Touch a JS file (ex. `public/js/c3viz.js`)    
+>     var chart = c3.generate({
+        bindto: '#chart',
+        data: {
+          columns: [
+            ['Web Developer', 148500, 188000],
+            ['Average Career Growth', 150539, 160328]
+          ]
+        }
+>     });
 
 * [Reusable Charts C3js](http://c3js.org/)
 * [C3js Github Resources](https://github.com/c3js/c3)
