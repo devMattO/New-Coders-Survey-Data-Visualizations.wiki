@@ -1,5 +1,5 @@
 ## Queries
-`query GithubUserRepos ($userName: String!, $showAvatar: Boolean!) {
+    `query GithubUserRepos ($userName: String!, $showAvatar: Boolean!) {
   github {
     user(username: $userName){
       id
@@ -31,7 +31,7 @@ fragment RepoInfo on GithubRepo {
     message
   }
 }
-`  
+    `  
 ### Querying Variables
 `{
   "userName": "devmatto",
