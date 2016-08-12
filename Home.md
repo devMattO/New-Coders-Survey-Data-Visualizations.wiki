@@ -4,7 +4,7 @@ _Post updates & date here_
 
 **8/11/16 12:15pm**
 
-* Added surveydata to /models directory. This is a dependency for some sequelize functions.
+* Added surveydata to /models directory. **This is a dependency for some sequelize functions.**
 * Updated app.js to log data received
 * server.js logs requests, and will return a single record from the /api/stuff path
 
