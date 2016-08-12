@@ -17,11 +17,11 @@
 
 ### How to use:
 * Touch [`d3.min.js`](d3js.org) and [`c3.min.js`](https://raw.githubusercontent.com/c3js/c3/master/c3.min.js) in  
- your `public/lib` directory 
-* Touch [`c3.min.css`](https://raw.githubusercontent.com/c3js/c3/master/c3.min.css) in `public/css` directory
-* `<script src="[path to file]/d3.min.js"></script>`  
-  `<script src="[path to file]/c3.min.js"> </script>`
-
+ your `public/lib` directory   
+ `<script src="[path to file]/d3.min.js"></script>`  
+ `<script src="[path to file]/c3.min.js"> </script>`
+* Touch [`c3.min.css`](https://raw.githubusercontent.com/c3js/c3/master/c3.min.css) in `public/css` directory  
+   `<link href="/css/c3.css" rel="stylesheet" type="text/css">`
 
 * [Reusable Charts C3js](http://c3js.org/)
 * [C3js Github Resources](https://github.com/c3js/c3)
