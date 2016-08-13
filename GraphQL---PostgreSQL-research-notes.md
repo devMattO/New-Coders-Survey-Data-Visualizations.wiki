@@ -24,9 +24,11 @@
 
 ### Setting Up a Connection Pool with Sequelize    
 
-template from docs:      
+template from docs:   
+   
 `var sequelize = new Sequelize('postgres://user:pass@example.com:5432/dbname');`    
-
-my example:     
+    
+my example:    
+     
 `var sequelize = new Sequelize('postgres://MatthewOlsen@localhost:5432/programmerdata');`
 
