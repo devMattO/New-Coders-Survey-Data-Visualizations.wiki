@@ -2,6 +2,10 @@
 
 _Post updates & date here_
 
+**8/13/16 9:45am**
+
+* As of last night, pushed changes for basic layout of front page
+
 **8/11/16 12:15pm**
 
 * Added surveydata to /models directory. **This is a dependency for some sequelize functions.**
