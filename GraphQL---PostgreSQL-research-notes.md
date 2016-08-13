@@ -22,3 +22,9 @@
 
 [GraphQL: Learn by Doing (Part 3)](https://edgecoders.com/graphql-learn-by-doing-part-3-of-3-9b8ab33e56ad#.npduc9tiq)
 
+### Setting Up a Connection Pool with Sequelize    
+
+template from docs: `var sequelize = new Sequelize('postgres://user:pass@example.com:5432/dbname');`    
+
+my example: `var sequelize = new Sequelize('postgres://MatthewOlsen@localhost:5432/programmerdata');`
+
