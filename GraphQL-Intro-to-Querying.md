@@ -1,5 +1,6 @@
-## Queries     
-Demo code to be used in [Graphiql](http://graphql-swapi.parseapp.com/)    
+## Queries   
+  
+Copy and paste this demo code to be used in [Graphiql](http://graphql-swapi.parseapp.com/)    
 
     query GithubUserRepos ($userName: String!, $showAvatar: Boolean!) {
       github {
